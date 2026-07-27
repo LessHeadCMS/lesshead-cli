@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lesshead"
+version = "0.1.0"
+description = "The headless CMS with less overhead. Installer and project scaffolder for LessHead - the zero-dependency, drop-in Directus and Strapi replacement."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "LessHead" }]
+keywords = ["headless-cms", "cms", "directus", "strapi", "backend", "clickhouse", "mcp", "self-hosted", "api"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://lesshead.com"
+Repository = "https://github.com/LessHeadCMS/lesshead-cli"
+Issues = "https://github.com/LessHeadCMS/lesshead-cli/issues"
+
+[project.scripts]
+lesshead = "lesshead.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lesshead"]

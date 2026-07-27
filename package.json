@@ -1,0 +1,35 @@
+{
+  "name": "lesshead",
+  "version": "0.1.0",
+  "description": "The headless CMS with less overhead. Installer and project scaffolder for LessHead - the zero-dependency, drop-in Directus and Strapi replacement.",
+  "keywords": [
+    "headless-cms",
+    "cms",
+    "directus",
+    "strapi",
+    "backend",
+    "clickhouse",
+    "mcp",
+    "self-hosted",
+    "api"
+  ],
+  "homepage": "https://lesshead.com",
+  "bugs": "https://github.com/LessHeadCMS/lesshead-cli/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LessHeadCMS/lesshead-cli.git"
+  },
+  "license": "MIT",
+  "author": "LessHead",
+  "type": "module",
+  "bin": {
+    "lesshead": "bin/lesshead.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
